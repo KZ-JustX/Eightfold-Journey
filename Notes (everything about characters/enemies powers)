@@ -1,0 +1,158 @@
+﻿Перс
+Оружие
+Особые навыки
+ХП
+СП
+
+
+У всех врагов и пати начальное аккураси 85%.
+Системы БП нет.
+Шанс сбежать 15% (успешный побег засчитается как выигранный, в противном случае вся команда не сможет в текущем ходе ничего сделать).
+Защита составляет 30%, в следующем ходе защитившийся актит самым первым из союзников.
+Рандом мультихиты допускают несколько попаданий по одному персу/врагу, они необязательно spreading по всем возможным вариантам.
+У врагов где написано просто "физ атака", значит слабая/нормальная физ атака. "средняя" и "сильная" уже больше урона.
+Баффы/дебаффы не складываются, но обновляется длительность.
+Щиты врагов блокируют 25% входящего урона (и физ и элем).
+Сломанный враг пропускает свою очередь в текущем и следующем ходе, потом восстанавливает свои прежние единицы щита.
+
+
+Ochette
+Топор 200
+Provoke (5 SP) на 1 удар - призывает зверя компаньона который 1 раз бьёт и гарантированно снимает одну единицу щита.
+750
+80
+
+
+Castti
+Топор 200
+Vitality Brew (8 SP): Повысить физ атаку всем персам на 15% на 3 хода/Frailty Elixir (8 SP): понизить физ атаку всем врагам на 15% на 3 хода
+850
+90
+
+
+Temenos
+Посох 90
+Heal Wounds (10 SP): (Захилить всех персов на 300 ХП/Holy Light (8 SP): Световая атака на 1 врага 200/Luminescence (13 SP): Световая атака на всех врагов 180
+730
+150
+
+
+Osvald
+Посох 90
+Fireball (14 SP): Огонь на всех врагов 200/Icewind (14 SP): Лёд на всех врагов 200
+700
+140
+
+
+Partitio
+Копьё 150
+Arrow of Fortune (12 SP): Сильная атака луком на 1 врага 270/Full Pockets (9 SP): Восстановить всем персам кроме самого 25 СП
+830
+90
+
+
+Agnea
+Даггер 110
+Dance of Precision (7 SP): Повысить всем персам аккураси на 15% на 3 хода/Dance of Deception (7 SP): Понизить всем врагам аккураси на 20% на 3 хода
+730
+90
+
+
+Throné
+Даггер 110
+Steal (5 SP): Украсть у врага один из 3 предметов на рандом (75-100 хп - 10%  шанс украсть;  50-74 - 30; 25-49 - 60%; 1-24 - 90%)/Darkest Night (6 SP): Элемент тьмы на одного врага 180
+750
+80
+
+
+Hikari
+Меч 180
+Tenretsuzan (15 SP): Сильная атака по одному врагу 400/Aggressive Thrust (5 SP): Три удара мечом по рандом врагам, каждый 70 урона
+900
+80
+
+
+
+
+
+
+Поссибл враги:
+
+
+Абилки
+ХП
+Слабости
+
+
+
+1 раунд
+Porcupine
+Физ атака на 1 перса 75/100%
+700
+Меч, лук, посох, даггер, топор. 2 единицы щита
+
+2 раунд
+Boar + 1 Porcupine 65/100%
+Физ атака на 1 перса 100/50%, сильная физ атака на 1 перса 160/25%, физ атака по всем персам 65 каждому/25%
+1100
+Меч, топор, посох, даггер. 3  единицы щита
+
+3 раунд
+Mountain Ape + 3 Porcupine 55/100%
+Физ атака на 1 перса 100/40%, 3 физ атаки на рандом персов 45 каждому/35%, физ атака по всем персам 65 каждому/25%
+1600
+Топор, даггер, лёд, свет. 4 единицы щита
+
+4 раунд
+Giant Scorpion + Boar 90/50%  145/25%  60 каждому/25%
+Физ атака на 1 перса 110/40%, физ атака по всем персам 65 каждому/30%, средняя атака огнём на 1 перса 130/30%
+2000
+Меч, копьё, топор, лёд. 6 единиц щита
+
+5 раунд
+High Wolf + 3 Mountain Ape 85/40%  40 каждому/35%  55 каждому/25%
+Физ атака на 1 перса 130/40%, 2 сильные физ атаки на 2 рандом перса 130 каждому/30%, средняя атака льдом на всех персов 100 каждому/30%
+3000
+Посох, лук, даггер. 8 единиц щита
+
+
+
+
+Описания на экране выбора персов:
+
+Ochette
+Physical DPS / Summoner
+A cheerful young huntress who travels the world in search of rare creatures. Her bond with nature is her greatest strength.
+
+Castti
+Healer / Support
+A compassionate apothecary suffering from memory loss. She travels in search of her forgotten past while helping those in need.
+
+Throné
+Physical DPS / Support
+A skilled thief who dreams of escaping the criminal organization that controls her life. Clever, cautious, and deadly.
+
+Osvald
+Magic DPS / AoE
+A brilliant scholar who lost everything and seeks revenge. His intelligence and mastery of elemental magic make him a formidable opponent.
+
+Partitio
+Physical DPS / Support
+An optimistic merchant determined to rid the world of poverty. His resourcefulness and generosity make him a valuable ally.
+
+Agnea
+Support / Utility
+A bright and aspiring dancer who dreams of bringing happiness to people everywhere. Her charm inspires and empowers her allies.
+
+Temenos
+Magic DPS / Healer
+A witty cleric with a sharp mind and a talent for investigation. He questions everything, even the beliefs he is supposed to uphold.
+
+Hikari
+Physical DPS / Tank
+An honorable warrior prince who seeks to unite his divided homeland. He fights for a future where his people can live in peace.
+
+
+!!!!!!У МЕНЯ В ИГРЕ ПОКА НЕТ 5 РАУНДОВ И НЕКОТОРЫХ СЛОЖНЫХ АБИЛОК (Steal, баффы/дебаффы и Full Pockets) 🥺😭😭😭😭😭😭😭😭😭😭!!!!!!!!
+
+я из-за проекта чуть не умер🥰 
