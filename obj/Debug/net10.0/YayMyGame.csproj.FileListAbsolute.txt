@@ -1,0 +1,95 @@
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\bin\Debug\net10.0\YayMyGame.exe
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\bin\Debug\net10.0\YayMyGame.deps.json
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\bin\Debug\net10.0\YayMyGame.runtimeconfig.json
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\bin\Debug\net10.0\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\bin\Debug\net10.0\YayMyGame.pdb
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\obj\Debug\net10.0\YayMyGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfo.cs
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\obj\Debug\net10.0\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\obj\Debug\net10.0\refint\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\obj\Debug\net10.0\YayMyGame.pdb
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\obj\Debug\net10.0\YayMyGame.genruntimeconfig.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame\obj\Debug\net10.0\ref\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\bin\Debug\net10.0\YayMyGame.exe
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\bin\Debug\net10.0\YayMyGame.deps.json
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\bin\Debug\net10.0\YayMyGame.runtimeconfig.json
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\bin\Debug\net10.0\YayMyGame.runtimeconfig.dev.json
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\bin\Debug\net10.0\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\bin\Debug\net10.0\YayMyGame.pdb
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\YayMyGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfoInputs.cache
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfo.cs
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.CoreCompileInputs.cache
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\refint\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\YayMyGame.pdb
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\YayMyGame.genruntimeconfig.cache
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\ref\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.Up2Date
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.exe
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.deps.json
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.runtimeconfig.json
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.pdb
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfo.cs
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\refint\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.pdb
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.genruntimeconfig.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\ref\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfoInputs.cache
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfo.cs
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.CoreCompileInputs.cache
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\refint\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.pdb
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.exe
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.deps.json
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.runtimeconfig.json
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.runtimeconfig.dev.json
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\bin\Debug\net10.0\YayMyGame.pdb
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.genruntimeconfig.cache
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\ref\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGame (3)\YayMyGame (2)\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.Up2Date
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.exe
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.deps.json
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.runtimeconfig.json
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.runtimeconfig.dev.json
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.pdb
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfoInputs.cache
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfo.cs
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.CoreCompileInputs.cache
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\refint\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.pdb
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.genruntimeconfig.cache
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\ref\YayMyGame.dll
+C:\Users\Малика\Desktop\Рабочий стол новыйй\My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.Up2Date
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.exe
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.deps.json
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.runtimeconfig.json
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\YayMyGame.pdb
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.AssemblyInfo.cs
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\refint\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.pdb
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.genruntimeconfig.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\ref\YayMyGame.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.AssemblyReference.cache
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\bin\Debug\net10.0\MySqlConnector.dll
+C:\Users\Student\Desktop\Don't touch this. My works\YayMyGameIMSOTIRED\YayMyGame\obj\Debug\net10.0\YayMyGame.csproj.Up2Date
