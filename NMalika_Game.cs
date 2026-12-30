@@ -5,18 +5,19 @@ partial class Game
 {
     public void StartGame()
     {
-        int accountChoice = ShowAccountMenu();
+        bool authenticated = false;
 
-        if (accountChoice == 0)
-            return;
+        while (!authenticated)
+        {
+            int accountChoice = ShowAccountMenu();
 
-        if (accountChoice == 1)
-        {
-            ShowSignIn();
-        }
-        else if (accountChoice == 2)
-        {
-            ShowSignUp();
+            if (accountChoice == 0)
+                return;
+
+            if (accountChoice == 1)
+                authenticated = ShowSignIn();
+            else if (accountChoice == 2)
+                authenticated = ShowSignUp();
         }
 
         bool running = true;
@@ -137,7 +138,7 @@ partial class Game
         }
     }
 
-    void ShowSignIn()
+    bool ShowSignIn()
     {
         Console.Clear();
 
@@ -164,48 +165,72 @@ partial class Game
         Console.Write("Password: ");
         string password = ReadPassword(30);
 
-        // MySQL login will be added here
+        if (Database.Login(username, password))
+        {
+            PrintCentered("Login successful!");
+            Console.ReadKey(true);
+            return true;
+        }
+        else
+        {
+            PrintCentered("Invalid username or password!");
+            Console.ReadKey(true);
+            return false;
+        }
     }
 
-    void ShowSignUp()
+    bool ShowSignUp()
     {
-        Console.Clear();
-
-        Console.ForegroundColor = ConsoleColor.Blue;
-        Console.WriteLine(new string('-', Console.WindowWidth));
-        Console.ResetColor();
-
-        PrintCentered("SIGN UP");
-
-        Console.ForegroundColor = ConsoleColor.Blue;
-        Console.WriteLine(new string('-', Console.WindowWidth));
-        Console.ResetColor();
-
-        Console.WriteLine();
-        Console.WriteLine();
-
-        int inputX = (Console.WindowWidth - 30) / 2 - 8;
-
-        Console.SetCursorPosition(inputX, Console.CursorTop);
-        Console.Write("Create username: ");
-        string username = Console.ReadLine() ?? "";
-
-        Console.SetCursorPosition(inputX, Console.CursorTop);
-        Console.Write("Create password: ");
-        string password = ReadPassword(30);
-
-        Console.SetCursorPosition(inputX, Console.CursorTop);
-        Console.Write("Repeat password: ");
-        string repeatPassword = ReadPassword(30);
-
-        if (password != repeatPassword)
+        while (true)
         {
-            PrintCentered("Passwords do not match!");
-            Console.ReadKey(true);
-            return;
-        }
+            Console.Clear();
 
-        // MySQL registration will be added here
+            Console.ForegroundColor = ConsoleColor.Blue;
+            Console.WriteLine(new string('-', Console.WindowWidth));
+            Console.ResetColor();
+
+            PrintCentered("SIGN UP");
+
+            Console.ForegroundColor = ConsoleColor.Blue;
+            Console.WriteLine(new string('-', Console.WindowWidth));
+            Console.ResetColor();
+
+            Console.WriteLine();
+            Console.WriteLine();
+
+            int inputX = (Console.WindowWidth - 30) / 2 - 8;
+
+            Console.SetCursorPosition(inputX, Console.CursorTop);
+            Console.Write("Create username: ");
+            string username = Console.ReadLine() ?? "";
+
+            Console.SetCursorPosition(inputX, Console.CursorTop);
+            Console.Write("Create password: ");
+            string password = ReadPassword(30);
+
+            Console.SetCursorPosition(inputX, Console.CursorTop);
+            Console.Write("Repeat password: ");
+            string repeatPassword = ReadPassword(30);
+
+            if (password != repeatPassword)
+            {
+                PrintCentered("Passwords do not match!");
+                Console.ReadKey(true);
+                continue;
+            }
+
+            if (Database.Register(username, password))
+            {
+                PrintCentered("Registration successful!");
+                Console.ReadKey(true);
+                return true;
+            }
+            else
+            {
+                PrintCentered("Username already exists!");
+                Console.ReadKey(true);
+            }
+        }
     }
 
     string ReadPassword(int maxLength)
